@@ -1,11 +1,8 @@
-# SV Bakede – Website-Editor (Testversion)
+# SV Bakede – Website-Editor
 
-Programm für Windows, mit dem die Website des Schützenvereins Bakede bearbeitet wird:
+Programm für Windows, mit dem die Website des Schützenvereins Bakede gepflegt wird:
 Termine, Beiträge, Personen, Seiten und Fotos ändern, das Ergebnis sofort in der Vorschau sehen
-und später mit einem Klick veröffentlichen.
-
-**Das ist eine Testversion.** Zum Ausprobieren ist alles erlaubt: An der echten Website ändert sich
-dabei nichts.
+und mit einem Klick veröffentlichen.
 
 ## Herunterladen
 
@@ -23,26 +20,31 @@ Unter **[Releases](../../releases)** die oberste (neueste) Version öffnen und d
 
 Benötigt wird Windows 10 oder 11. Weitere Programme muss man nicht installieren.
 
-## Was in der Testversion geht
+## Was das Programm kann
 
 - Alle Seiten und zentralen Inhalte bearbeiten (Termine, Beiträge, Hinweisleiste, Personen, Majestäten,
   Trainingszeiten, Seiten und Menü), Fotos vom Computer einfügen, neue Seiten anlegen.
-- Rechts die **Vorschau**: So würde die Website aussehen. Mit **„Handy“** sieht man die Handy-Ansicht,
+- Rechts die **Vorschau**: So sieht die Website aus. Mit **„Handy“** sieht man die Handy-Ansicht,
   mit **„⌖ Wo bearbeiten?“** zeigt das Programm, wo man einen Teil der Seite ändert.
-- Alles wird automatisch auf diesem PC gespeichert.
+- Alles wird automatisch auf diesem PC gespeichert, bis man es veröffentlicht.
+- **„Veröffentlichen“** stellt die Änderungen auf die Website. Sie sind danach sofort für alle zu sehen.
+  Vorher sichert das Programm den bisherigen Stand automatisch; unter „Sicherungen“ lässt er sich
+  zurückholen.
+- Beim Start holt sich das Programm den aktuellen Stand vom Server. So kann man an jedem PC
+  weiterarbeiten.
 
-**Veröffentlichen geht in der Testversion noch nicht**, weil dafür der Server-Zugang fehlt. Ein Klick auf
-„Veröffentlichen“ öffnet nur die Seite „Server-Zugang“. Die kann man in der Testversion einfach
-überspringen und links eine andere Seite wählen.
+Für das Veröffentlichen braucht man einmalig die Zugangsdaten für den Server (Seite „Server-Zugang“).
+Das Passwort speichert das Programm sicher in Windows, nicht in einer Datei.
 
 ## Neue Versionen
 
-Ab Version 0.1.2 steht unten links im Programm **„Updates suchen“**. Ein Klick prüft, ob es eine neue
-Version gibt, und installiert sie auf Wunsch. Das Programm schließt sich dabei kurz und startet von selbst
-neu, alle Änderungen bleiben erhalten. Wird gerade keine neue Version angeboten, meldet das Programm das.
+Das Programm prüft bei jedem Start selbst, ob es eine neue Version gibt, und fragt dann, ob sie
+installiert werden soll. Unten links steht außerdem **„Updates suchen“** für eine Prüfung von Hand.
+Beim Installieren schließt sich das Programm kurz und startet von selbst neu; alle Änderungen bleiben
+erhalten.
 
-Wer noch Version 0.1.0 oder 0.1.1 hat, installiert die neueste Version einmal von Hand (wie oben beschrieben, die alte
-Version wird dabei ersetzt). Danach geht es über den Knopf.
+Wer noch eine Version vor 0.1.2 hat, installiert die neueste Version einmal von Hand (wie oben
+beschrieben, die alte Version wird dabei ersetzt). Danach geht es von selbst.
 
 ## Entfernen
 
@@ -50,5 +52,5 @@ Windows-Einstellungen → Apps → Installierte Apps → „SV Bakede Website“
 
 ## Rückmeldungen
 
-Was unklar war, was gefehlt hat oder was nicht funktioniert hat: bitte einfach der Person mitteilen,
-die diesen Link geschickt hat. Ein Bildschirmfoto hilft oft am meisten.
+Was unklar ist, was fehlt oder was nicht funktioniert: bitte der Person mitteilen, die das Programm
+eingerichtet hat. Ein Bildschirmfoto hilft oft am meisten.
