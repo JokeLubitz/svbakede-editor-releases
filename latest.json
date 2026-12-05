@@ -1,11 +1,11 @@
 {
-  "version": "1.0.0",
-  "notes": "Version 1.0: Links können in einem neuen Tab öffnen, das Programm sucht beim Start selbst nach Updates.",
-  "pub_date": "2026-11-22T05:05:50Z",
+  "version": "1.1.0",
+  "notes": "Version 1.1: Hinweisleiste auf allen Seiten, mit eigener Farbe und als Laufschrift.",
+  "pub_date": "2026-12-05T20:05:08Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSZGZXWjA4ejlBVmN2S2Q5Tzh3Y1UwWlNRMWIvaUxZdzRsaGJtYWFHTGhrRStoRm82eUVCNkVtVzdnQnoxcVN6aS9RelZuUVRFN3FaZEZaYzBvUFlPQklyUHM2ZUlhNGcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1MzIzOTQ4CWZpbGU6U1YgQmFrZWRlIFdlYnNpdGVfMS4wLjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMC4wClVZdkRvQ1MxN0JyMXovK2FqMXB0d0JPZ1Y4cHJNRFM2b0ZCTU55LzZYZnRtNHpveWJVc0ZWS3A5SkhOWUR5QUFnTlRzb1pZSzBoV21CM2lRYmNiSkFBPT0K",
-      "url": "https://github.com/JokeLubitz/svbakede-editor-releases/releases/download/v1.0.0/SV-Bakede-Website-Editor_1.0.0_Setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSZGZXWjA4ejlBVldyVWEzYy9EV2tRTU9FaWZhMmsycFFuYXgydE5tT3ViczVRZU9CbXR1OVhCdFljU1pSRmw0SjhGMlBMOW1XR3RZWkZFMG1DUHJzbUVVV0xkc3VaSFFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTAxMTA4CWZpbGU6U1YgQmFrZWRlIFdlYnNpdGVfMS4xLjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMS4wCk54ckRrSHcyZC9BWXdmcFNiMUhVME0vTzJZa2Z0bGNZK2ZuR1NkdHd2bmEyWWFLeFk2ZDF3VGFQdDJlMDgyYXAxaDR1dWJBN1NmbUw1K2ZlOWtlaERnPT0K",
+      "url": "https://github.com/JokeLubitz/svbakede-editor-releases/releases/download/v1.1.0/SV-Bakede-Website-Editor_1.1.0_Setup.exe"
     }
   }
 }
