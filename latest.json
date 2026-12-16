@@ -1,11 +1,11 @@
 {
-  "version": "1.2.0",
-  "notes": "Version 1.2: Foto auf der Startseite wahlweise hochkant, Größe per Regler einstellbar.",
-  "pub_date": "2026-12-16T19:09:15Z",
+  "version": "1.2.1",
+  "notes": "Version 1.2.1: Nach dem Veröffentlichen sehen Besucher Änderungen an der Gestaltung sofort.",
+  "pub_date": "2026-12-16T20:01:06Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSZGZXWjA4ejlBVlpQdWpNdk84MXkxSmZzdnZjYlh2KytZQW90clN3V0VmVlZaODlsL0w1U3dKc2JKNlJ2MHpkUFJocXViQkw0bWg1YU5GL08rWGJLblJrWi90RVhVQUFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDQ4MTU0CWZpbGU6U1YgQmFrZWRlIFdlYnNpdGVfMS4yLjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMi4wCjRGZGdoQ0VYUHRsSWdoOFlDQkJodVJBV1JxM3hEK0J6SXpjOW5QQWlPV3hObStQUzZESWZiR2RZS3dqc2k1VFV6UzJqYm1DS3UwTGkwUHZBOUhwaUNBPT0K",
-      "url": "https://github.com/JokeLubitz/svbakede-editor-releases/releases/download/v1.2.0/SV-Bakede-Website-Editor_1.2.0_Setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSZGZXWjA4ejlBVlY4dS84T0VIQ1lMb0N4ZkJOdVpYZU1ZY0hPdU5Kcnp1NHZDMjg0dVc1USthN1BLWllzb2ozaG5WREpUbUh2SmxnakNRTGZ3OURlM0c2S1hSUkFuc1FNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDUxMjY1CWZpbGU6U1YgQmFrZWRlIFdlYnNpdGVfMS4yLjFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMi4xCmNlc0VhY2xOd3pDaE5QNW9Cblh3UTExVW5qM1lqWGdVOFRWQjQzVnBQVUlLWE9YM29iUlU2RW5GT1plOTM1QnJ4TDZMWEpDQkxiT3cwaTV2UnBCMkR3PT0K",
+      "url": "https://github.com/JokeLubitz/svbakede-editor-releases/releases/download/v1.2.1/SV-Bakede-Website-Editor_1.2.1_Setup.exe"
     }
   }
 }
